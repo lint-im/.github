@@ -61,8 +61,8 @@ LINT는 자체 서비스를 직접 기획·운영하고, 외부 클라이언트�
 - **연세대학교 원주의과대학 학생상담코칭센터** — 웹사이트 제작 및 운영
 - **BioBytes** — 기업 웹사이트 제작
 - **Myotest** — 검진정보 연동 근육건강 보고서 웹사이트 제작
-- **Gallery Life, GALA** — 운영 및 유지보수
-- **Naver SmartStore, Arming Store** — 스토어 운영 지원
+- **Gallery Life, 갤라** — 운영 및 유지보수
+- **Naver SmartStore, 아밍** — 스토어 운영 지원
 
 → [전체 포트폴리오 보기](https://lint.im/about/portfolio)
 
